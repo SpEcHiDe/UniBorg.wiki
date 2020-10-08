@@ -1,3 +1,6 @@
+if Telegram.org is blocked by your ISP, you can try your luck with [@useTGxBot](https://github.com/SpEcHiDe/MyTelegramOrgRoBot)
+
+
 1. Login to https://my.telegram.org using an already registered Telegram account.
 ![Telegram Login Page](https://telegra.ph/file/e22ae7840c858d52ff9f1.png)
 
