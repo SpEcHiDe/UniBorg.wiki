@@ -6,7 +6,7 @@
 **[@TeleThonSnippets](https://telegram.dog/TeleThonSnippets) is free software. That means using it is a right: you are free to use it for absolutely any purpose whatsoever. However, help and support with using it is a privilege. If you misbehave or want to do bad things, nobody is obligated to help you and you're not welcome here.**
 
 
-👉 [How to Deploy @UniBorg to Heroku?](https://t.me/UniBorg/28)
+👉 [How to Deploy @UniBorg to Heroku?](https://github.com/SpEcHiDe/UniBorg/wiki/Login-%F0%9F%98%90-and-Create-a-Session-%F0%9F%98%83%F0%9F%A4%94)
 
 👉 How to Deploy @UniBorg to a GNU/Linux VPS?
 
