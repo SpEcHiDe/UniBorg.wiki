@@ -13,7 +13,9 @@ TG_BOT_USER_NAME_BF_HER should not contain '@'. if bot username is @BorgHelpBot,
 
 5️⃣ after deploying, enable the Dyno, and open Heroku Logs.
 
-6️⃣ it should show send /start to your bot username.
+6️⃣ it should show send /start to your bot username. 
+
+you need to send `/start @username` to the bot.
 
 7️⃣ then follow the on screen instructions.
 
